@@ -14,7 +14,7 @@ int main()
 
 {
     int row[2][2] = {{1, 2}, {3, 4}};
-    int column[2][2] = {{5, 6}, {7, 8}};
+    int column[2][2] = {{5, 6}, {7, 8}}; 
     
     cout << "subtraction" << endl;
     
